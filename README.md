@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./terminal.svg" width="100%" alt="Hiba AllAH Manai, final-year IT student (DSI) in Bizerte, Tunisia, looking for a PFE internship in software development">
+  <img src="./terminal.svg" width="100%" alt="HibaM, final-year IT student (DSI) , looking for a PFE internship in software development">
 </p>
 
 ### `$ cat projects.txt`
@@ -12,4 +12,5 @@
 
 ### `$ ./contact.sh`
 
-📫 [manaihiba788@gmail.com](mailto:manaihiba788@gmail.com)
+[manaihiba788@gmail.com](mailto:manaihiba788@gmail.com)
+[LinkedIn](www.linkedin.com/in/hiba-manai)
