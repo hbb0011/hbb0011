@@ -53,4 +53,5 @@ Building web &amp; mobile apps with Java, Spring Boot, Angular, Flutter and AI
   <img src="https://www.gitskins.com/api/section/social?username=hbb0011&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F208547709%3Fu%3D8368da42e9a7f06457a5178067081b12a35bd53a%26v%3D4" alt="hbb0011 social visual" />
 </p>
 
-<a href="https://github.com/hbb0011">GitHub</a>
+<a href="mailto:manaihiba788@gmail.com">mail</a>
+<a href="https://linkedin.com/in/hiba-manai" target="_blank">LinkedIn</a>
