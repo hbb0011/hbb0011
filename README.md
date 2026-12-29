@@ -1,16 +1,15 @@
-## Hi there 👋
+<p align="center">
+  <img src="./terminal.svg" width="100%" alt="Hiba AllAH Manai, final-year IT student (DSI) in Bizerte, Tunisia, looking for a PFE internship in software development">
+</p>
 
-<!--
-**hbb0011/hbb0011** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### `$ cat projects.txt`
 
-Here are some ideas to get you started:
+- **When2Meet**: smart calendar and study planner with AI timetable import (Angular, Spring Boot, Java, MySQL, Kotlin, Gemini)
+- **Rihla**: cross-platform travel app for exploring Tunisia (Flutter, Dart, Provider, REST API)
+- **Derja Learner**: English and French to Tunisian Derja learning app (Flutter, Dart, Provider, REST API)
+- **E-Commerce Platform**: catalog, cart and orders (Node.js, MySQL, JavaScript, Bootstrap)
+- **Streaming Platform**: movies and series, built in both Laravel and Spring Boot
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### `$ ./contact.sh`
+
+📫 [manaihiba788@gmail.com](mailto:manaihiba788@gmail.com)
