@@ -13,4 +13,4 @@
 ### `$ ./contact.sh`
 
 [manaihiba788@gmail.com](mailto:manaihiba788@gmail.com)
-[LinkedIn](www.linkedin.com/in/hiba-manai)
+[LinkedIn](https://linkedin.com/in/hiba-manai)
